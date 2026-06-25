@@ -1,0 +1,172 @@
+{
+  "инста_пампы": {
+    "name": "инста пампы",
+    "price": "15кк",
+    "available": true
+  },
+  "рюкзак_тун_тун_сахур": {
+    "name": "рюкзак тун тун сахур",
+    "price": "20кк",
+    "available": true
+  },
+  "яндекс_рюкзак": {
+    "name": "Яндекс рюкзак",
+    "price": "25кк",
+    "available": true
+  },
+  "рюкзак_deliviry_kaif": {
+    "name": "рюкзак Deliviry Kaif",
+    "price": "10кк",
+    "available": true
+  },
+  "offdyeвсе_цвета": {
+    "name": "offdye(все цвета)",
+    "price": "3кк",
+    "available": false
+  },
+  "jeremy_scoot_usa": {
+    "name": "jeremy scoot usa",
+    "price": "1кк",
+    "available": false
+  },
+  "jeremy_scoot_pink_dog__1kk": {
+    "name": "jeremy scoot pink dog  1kk",
+    "price": "1кк",
+    "available": false
+  },
+  "1кк": {
+    "name": "маска белого кота",
+    "price": "5кк",
+    "available": true
+  },
+  "айфон_17_про_макссразу_все_цве": {
+    "name": "айфон 17 про макс(сразу все цвета)",
+    "price": "3кк",
+    "available": false
+  },
+  "маска_гуччисо_слезами_1кк": {
+    "name": "Маска гуччи( без слез)",
+    "price": "🔙 Меню",
+    "available": false
+  },
+  "maison_margiela_future": {
+    "name": "Maison margiela future",
+    "price": "5кк",
+    "available": true
+  },
+  "камуфляж_тигр_бейпчерный": {
+    "name": "камуфляж тигр бейп(черный)",
+    "price": "4кк",
+    "available": true
+  },
+  "balenciaga_track_burgery": {
+    "name": "Balenciaga track burgery",
+    "price": "2кк",
+    "available": false
+  },
+  "balenciaga_track_красные": {
+    "name": "balenciaga track красные",
+    "price": "8кк",
+    "available": true
+  },
+  "litenergy_backcpack": {
+    "name": "litenergy backcpack",
+    "price": "11кк",
+    "available": true
+  },
+  "рюкзак_динозавр": {
+    "name": "рюкзак динозавр",
+    "price": "5кк",
+    "available": true
+  },
+  "wb_пакет": {
+    "name": "wb пакет",
+    "price": "6кк",
+    "available": true
+  },
+  "сумка_usa": {
+    "name": "сумка usa",
+    "price": "12кк",
+    "available": true
+  },
+  "сумка_сетка": {
+    "name": "сумка сетка",
+    "price": "4кк",
+    "available": true
+  },
+  "мексиканская_шляпа_10кк": {
+    "name": "мексиканская шляпа",
+    "price": "10кк",
+    "available": true
+  },
+  "очки_burberry_1кк": {
+    "name": "очки burberry 1кк",
+    "price": "1кк",
+    "available": false
+  },
+  "шапка_с_пропелером": {
+    "name": "шапка с пропелером",
+    "price": "10кк",
+    "available": true
+  },
+  "радужные_наушники": {
+    "name": "радужные наушники",
+    "price": "7кк",
+    "available": true
+  },
+  "рюкзак_mcdonald": {
+    "name": "рюкзак McDonald",
+    "price": "6кк",
+    "available": true
+  },
+  "каструляс_эфектами": {
+    "name": "каструля(с эфектами)",
+    "price": "4.5кк",
+    "available": true
+  },
+  "черная_фуражка_valentino": {
+    "name": "черная фуражка valentino",
+    "price": "7кк",
+    "available": true
+  },
+  "дюп_любой_вещи": {
+    "name": "дюп ЛЮБОЙ вещи",
+    "price": "5кк",
+    "available": true
+  },
+  "корона_вампира": {
+    "name": "Корона вампира(с эфектами)",
+    "price": "5кк",
+    "available": true
+  },
+  "фуражка_chanel": {
+    "name": "фуражка chanel",
+    "price": "5кк",
+    "available": true
+  },
+  "lv_boingс_эфектами": {
+    "name": "LV boing(с эфектами)",
+    "price": "16кк",
+    "available": true
+  },
+  "катя_кищук": {
+    "name": "катя кищук",
+    "price": "1кк",
+    "available": false
+  },
+  "мишки_jeremy_scoot": {
+    "name": "мишка jeremy scoot",
+    "price": "300к",
+    "available": false
+  },
+  "dior(лыжная_маска)_—_2кк": {
+    "name": "Диор(лыжная маска)",
+    "price": "2кк",
+    "available": false
+  },
+  "рюкзак_маквин": {
+    "name": "рюкзак маквин",
+    "price": "15кк",
+    "available": true
+  }
+}

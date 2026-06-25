@@ -1,0 +1,144 @@
+{
+  "001": {
+    "user_id": 7596957034,
+    "username": "rp_mened",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item",
+    "status": "done"
+  },
+  "002": {
+    "user_id": 5050624075,
+    "username": "laanvikss",
+    "item": "шапка с пропелером",
+    "price": "10кк",
+    "type": "item"
+  },
+  "003": {
+    "user_id": 1951978495,
+    "username": "tigrvkletke02",
+    "item": "каструля(с эфектами)",
+    "price": "4.5кк",
+    "type": "item"
+  },
+  "004": {
+    "user_id": 6177516691,
+    "username": "u7si49",
+    "item": "каструля(с эфектами)",
+    "price": "4.5кк",
+    "type": "item"
+  },
+  "005": {
+    "user_id": 7596957034,
+    "username": "rp_mened",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "006": {
+    "user_id": 5611248894,
+    "username": "dorazzzz",
+    "item": "НАЙДЕМ ЛЮБУЮ ВЕЩЬ",
+    "price": "(цена зависит от вещи)",
+    "type": "service"
+  },
+  "007": {
+    "user_id": 5873050142,
+    "username": "m1kkk2",
+    "item": "сумка сетка",
+    "price": "4кк",
+    "type": "item"
+  },
+  "008": {
+    "user_id": 7596957034,
+    "username": "rp_mened",
+    "item": "Корона вампира(с эфектами)",
+    "price": "5кк",
+    "type": "item"
+  },
+  "009": {
+    "user_id": 5611248894,
+    "username": "dorazzzz",
+    "item": "НАЙДЕМ ЛЮБУЮ ВЕЩЬ",
+    "price": "(цена зависит от вещи)",
+    "type": "service",
+    "status": "left"
+  },
+  "010": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "011": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "012": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "013": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "014": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "015": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "016": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "017": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "018": {
+    "user_id": 2122741678,
+    "username": "qsbam",
+    "item": "фуражка chanel",
+    "price": "5кк",
+    "type": "item"
+  },
+  "019": {
+    "user_id": 6425959180,
+    "username": "Big_Boss1337",
+    "item": "НАЙДЕМ ЛЮБУЮ ВЕЩЬ",
+    "price": "(цена зависит от вещи)",
+    "type": "service"
+  },
+  "020": {
+    "user_id": 6425959180,
+    "username": "Big_Boss1337",
+    "item": "НАЙДЕМ ЛЮБУЮ ВЕЩЬ",
+    "price": "(цена зависит от вещи)",
+    "type": "service"
+  }
+}
